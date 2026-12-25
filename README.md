@@ -1,6 +1,6 @@
 # نادي إنجاز للقراءة — Injaz Reading Club
 
-منصة رقمية كاملة لنادي إنجاز للقراءة، مبنية بـ Next.js 15 وTailwind CSS وPrisma وSQLite.
+منصة رقمية كاملة لنادي إنجاز للقراءة، مبنية بـ Next.js 16 وTailwind CSS وPrisma وPostgreSQL.
 
 ---
 
@@ -23,7 +23,7 @@ cp .env.example .env
 محتوى `.env`:
 
 ```
-DATABASE_URL="file:./dev.db"
+DATABASE_URL="postgresql://user:password@localhost:5432/injaz"
 NEXTAUTH_SECRET="your-secret-key-change-in-production"
 NEXTAUTH_URL="http://localhost:3000"
 GOOGLE_BOOKS_API_KEY=""   # اختياري — يحسّن نتائج البحث
@@ -52,6 +52,8 @@ npm run dev
 ---
 
 ## 🔑 بيانات الدخول
+
+هذه الحسابات تجريبية للتشغيل المحلي فقط. غيّر كلمات المرور قبل نشر الموقع.
 
 | الدور | البريد الإلكتروني | كلمة المرور |
 |-------|-------------------|-------------|
@@ -139,14 +141,6 @@ prisma/
   schema.prisma        — مخطط قاعدة البيانات
   seed.ts              — البيانات التجريبية
 ```
-
----
-
-## 🔄 للانتقال من SQLite إلى PostgreSQL
-
-1. في `prisma/schema.prisma` غيّر `provider = "sqlite"` إلى `provider = "postgresql"`.
-2. حدّث `DATABASE_URL` في `.env`.
-3. شغّل `npx prisma migrate dev`.
 
 ---
 
