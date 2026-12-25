@@ -4,6 +4,10 @@
 
 ---
 
+![الصفحة الرئيسية](docs/screenshots/home.png)
+
+![صفحة الكتب](docs/screenshots/books.png)
+
 ## 🚀 التثبيت والتشغيل
 
 ### 1. تثبيت المتطلبات
